@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Consulta IMEI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Consulta IMEI</h1>
+    <div class="atualizacao">Última atualização<br>02/08/2025 10:56:23</div>
+  </header>
+
+  <main>
+    <h2>Confira a situação do seu aparelho celular</h2>
+    <p>
+      O cadastro e bloqueio de um aparelho celular é uma medida de segurança para impedir que, em caso de roubo, perda, furto ou extravio,
+      o aparelho seja utilizado de forma indevida. Você pode conferir se o seu aparelho celular está impedido preenchendo os espaços abaixo,
+      digitando os 14 primeiros dígitos do número de IMEI do seu aparelho.
+    </p>
+
+    <form>
+      <label for="imei">IMEI</label>
+      <input type="text" id="imei" name="imei" maxlength="14" />
+      <button type="submit">🔍 Consultar</button>
+    </form>
+
+    <table>
+      <thead>
+        <tr>
+          <th>IMEI</th>
+          <th>Resultado</th>
+          <th>Data Consulta</th>
+          <th>Responsável</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td colspan="4"></td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
